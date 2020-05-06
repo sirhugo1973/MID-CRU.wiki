@@ -26,4 +26,10 @@ In Target options | Floating point, select hardware (FPU) ( CT_ARCH_FLOAT_HW )
 8. `./ct-ng build`
 
 The build will take about half an hour, after which you will find your toolchain is
-present in ~/x-tools/arm-unknown-linux-gnueabihf.
+present in ~/x-tools/arm-<toolchain>-linux-gnueabihf.
+
+The ARM Cortex A8 toolchain is in the directory ~/x-tools/arm-<toolchain>-linux-
+gnueabihf/bin . In there you will find the cross compiler, arm-<toolchain>-linux-gnueabihf-
+gcc . To make use of it, you need to add the directory to your path using the
+following command:
+`PATH=~/x-tools/arm-<toolchain>-linux-gnueabihf/bin:$PATH`
